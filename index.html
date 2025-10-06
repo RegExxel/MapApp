@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peta Pencarian Modern</title>
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" 
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" 
+          crossorigin=""/>
+          
+    <!-- Google Fonts (Opsional, untuk font yang lebih menarik) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Kustom -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>Peta Pencarian Lokasi</h1>
+            <p>Temukan alamat, jalan, atau tempat menarik dengan mudah.</p>
+        </header>
+
+        <main>
+            <!-- Area Pencarian -->
+            <section class="search-section">
+                <form id="search-form">
+                    <div class="search-input-wrapper">
+                        <input 
+                            type="text" 
+                            id="search-input" 
+                            placeholder="Cari alamat, jalan, gedung, atau tempat..." 
+                            required
+                        >
+                        <button type="submit" id="search-btn">
+                            <span>Cari</span>
+                        </button>
+                    </div>
+                </form>
+                <div id="search-info" class="search-info"></div>
+            </section>
+
+            <!-- Container Peta -->
+            <section class="map-card">
+                <div id="map"></div>
+                <button id="find-me-btn" class="location-btn">📍 Gunakan Lokasi Saya</button>
+            </section>
+        </main>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" 
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" 
+            crossorigin=""></script>
+
+    <!-- JS Kustom -->
+    <script src="script.js"></script>
+</body>
+</html>
